@@ -1,3 +1,5 @@
+![AI Commander releases: signed binaries you can verify](assets/social-preview.png)
+
 # AI Commander
 
 AI Commander gives AI agents secure remote access to computers you control.
